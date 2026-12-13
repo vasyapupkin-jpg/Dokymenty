@@ -1,0 +1,95 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://raw.githubusercontent.com/vasyapupkin-jpg/Dokymenty/main/manifest.json",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "Коллекция документов VasyaPupkin"
+    ],
+    "ru": [
+      "Коллекция документов Васи Пупкина"
+    ]
+  },
+  "summary": {
+    "ru": [
+      "Пример IIIF манифеста для репозитория Dokymenty. Содержит отсканированные документы."
+    ]
+  },
+  "provider": [
+    {
+      "id": "https://github.com/vasyapupkin-jpg",
+      "type": "Agent",
+      "label": {
+        "ru": [
+          "VasyaPupkin-jpg"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://raw.githubusercontent.com/vasyapupkin-jpg/Dokymenty/main/canvas1.json",
+      "type": "Canvas",
+      "label": {
+        "ru": [
+          "Документ №1: Паспорт"
+        ]
+      },
+      "height": 2000,
+      "width": 1500,
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/vasyapupkin-jpg/Dokymenty/main/page1.json",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/vasyapupkin-jpg/Dokymenty/main/annotation1.json",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://raw.githubusercontent.com/vasyapupkin-jpg/Dokymenty/main/images/doc1.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 2000,
+                "width": 1500
+              },
+              "target": "https://raw.githubusercontent.com/vasyapupkin-jpg/Dokymenty/main/canvas1.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://raw.githubusercontent.com/vasyapupkin-jpg/Dokymenty/main/canvas2.json",
+      "type": "Canvas",
+      "label": {
+        "ru": [
+          "Документ №2: Справка"
+        ]
+      },
+      "height": 1800,
+      "width": 1200,
+      "items": [
+        {
+          "id": "https://raw.githubusercontent.com/vasyapupkin-jpg/Dokymenty/main/page2.json",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://raw.githubusercontent.com/vasyapupkin-jpg/Dokymenty/main/annotation2.json",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://raw.githubusercontent.com/vasyapupkin-jpg/Dokymenty/main/images/doc2.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 1800,
+                "width": 1200
+              },
+              "target": "https://raw.githubusercontent.com/vasyapupkin-jpg/Dokymenty/main/canvas2.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
