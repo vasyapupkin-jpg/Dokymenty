@@ -1,0 +1,100 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@type": "sc:Manifest",
+  "@id": "https://vasyapupkin.github.io/manifest.json",
+  "label": "Паспорт — VasyaPupkin",
+  "description": "Документ №1: Паспорт. Коллекция документов VasyaPupkin.",
+  "metadata": [
+    {
+      "label": "Название цифрового объекта",
+      "value": "Паспорт"
+    },
+    {
+      "label": "Сведения о документе",
+      "value": "Документ №1 из коллекции VasyaPupkin"
+    },
+    {
+      "label": "Количество страниц",
+      "value": "2"
+    },
+    {
+      "label": "Последовательность изображений",
+      "value": "1 → 2"
+    },
+    {
+      "label": "Технические параметры",
+      "value": "IIIF Presentation API 2.1, формат JPEG"
+    }
+  ],
+  "thumbnail": {
+    "@id": "https://vasyapupkin.github.io/images/passport_page1/full/200,/0/default.jpg",
+    "service": {
+      "@context": "http://iiif.io/api/image/2/context.json",
+      "@id": "https://vasyapupkin.github.io/images/passport_page1",
+      "profile": "http://iiif.io/api/image/2/level2.json"
+    }
+  },
+  "sequences": [
+    {
+      "@type": "sc:Sequence",
+      "@id": "https://vasyapupkin.github.io/manifest.json/sequence/normal",
+      "label": "Текущая последовательность страниц",
+      "canvases": [
+        {
+          "@type": "sc:Canvas",
+          "@id": "https://vasyapupkin.github.io/manifest.json/canvas/1",
+          "label": "Страница 1",
+          "width": 2480,
+          "height": 3508,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@type": "dctypes:Image",
+                "@id": "https://vasyapupkin.github.io/images/passport_page1/full/max/0/default.jpg",
+                "format": "image/jpeg",
+                "width": 2480,
+                "height": 3508,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://vasyapupkin.github.io/images/passport_page1",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://vasyapupkin.github.io/manifest.json/canvas/1"
+            }
+          ]
+        },
+        {
+          "@type": "sc:Canvas",
+          "@id": "https://vasyapupkin.github.io/manifest.json/canvas/2",
+          "label": "Страница 2",
+          "width": 2480,
+          "height": 3508,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@type": "dctypes:Image",
+                "@id": "https://vasyapupkin.github.io/images/passport_page2/full/max/0/default.jpg",
+                "format": "image/jpeg",
+                "width": 2480,
+                "height": 3508,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://vasyapupkin.github.io/images/passport_page2",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              },
+              "on": "https://vasyapupkin.github.io/manifest.json/canvas/2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "viewingDirection": "left-to-right",
+  "viewingHint": "paged"
+}
